@@ -1,0 +1,100 @@
+/* Landing page styles */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:#F2F4F7;overflow:hidden}
+
+/* Animated background */
+.animated-bg{
+  position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;
+  background:linear-gradient(135deg, #f093fb, #f5576c, #4facfe, #00f2fe);
+  background-size:400% 400%;
+  animation:gradientShift 8s ease infinite;
+  opacity:0.15;
+}
+
+@keyframes gradientShift{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* Hero container */
+.hero-container{
+  position:fixed;
+  top:0;left:0;right:0;bottom:0;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;
+  padding:20px;
+  z-index:1;
+}
+
+/* Headline */
+.headline{
+  font-size:48px;
+  font-weight:800;
+  color:#000000;
+  margin-bottom:16px;
+  letter-spacing:-0.8px;
+  max-width:600px;
+  animation:fadeInUp 0.8s ease 0.2s both;
+}
+
+/* Subheadline */
+.subheadline{
+  font-size:20px;
+  color:#6b7280;
+  font-weight:500;
+  margin-bottom:40px;
+  max-width:500px;
+  line-height:1.6;
+  animation:fadeInUp 0.8s ease 0.4s both;
+}
+
+/* Galaxy gradient button */
+.btn-cta{
+  display:inline-block;
+  background:linear-gradient(90deg, #ec4899, #3b82f6);
+  color:white;
+  padding:14px 32px;
+  border-radius:50px;
+  font-size:16px;
+  font-weight:600;
+  text-decoration:none;
+  cursor:pointer;
+  border:none;
+  box-shadow:0 10px 30px rgba(236,72,153,0.3);
+  transition:all 0.3s ease;
+  animation:fadeInUp 0.8s ease 0.6s both;
+}
+
+.btn-cta:hover{
+  transform:translateY(-4px);
+  box-shadow:0 15px 40px rgba(236,72,153,0.4);
+}
+
+.btn-cta:active{
+  transform:translateY(-2px);
+}
+
+/* Fade-out animation when leaving landing page */
+body.fade-out{
+  animation:pageExit 0.5s ease forwards;
+}
+
+@keyframes pageExit{
+  from{opacity:1;transform:translateY(0)}
+  to{opacity:0;transform:translateY(-30px)}
+}
+
+/* Fade-in animations */
+@keyframes fadeInUp{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* Responsive */
+@media (max-width:600px){
+  .headline{font-size:36px}
+  .subheadline{font-size:16px}
+  .btn-cta{padding:12px 24px;font-size:14px}
+}

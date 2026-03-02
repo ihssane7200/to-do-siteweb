@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do — Small Tasks, Big Results</title>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <div class="hero-container">
+    <h1 class="headline">Small Tasks, Big Results</h1>
+    <p class="subheadline">Plan smarter, stay focused, and achieve more every single day</p>
+    <button id="getStartedBtn" class="btn-cta">Get started</button>
+  </div>
+  <script>
+    document.getElementById('getStartedBtn').addEventListener('click', function() {
+      document.body.classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = '/index.html';
+      }, 500);
+    });
+  </script>
+</body>
+</html>

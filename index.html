@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do — Productivity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>To-Do List</h1>
+      <p class="subtitle">Organize tasks by Motivation, Focus, and Creativity</p>
+    </header>
+
+    <section class="add-task">
+      <input id="title" placeholder="Task title" />
+      <input id="details" placeholder="Details (optional)" />
+      <select id="category">
+        <option>Motivation</option>
+        <option>Focus</option>
+        <option>Creativity</option>
+      </select>
+      <button id="addBtn">Add Task</button>
+    </section>
+
+    <section id="tasks" class="tasks"></section>
+
+    <footer>
+      <small>Responsive • Color-coded themes • Animations • Notifications</small>
+    </footer>
+  </div>
+
+  <div id="toasts" aria-live="polite" class="toasts"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
